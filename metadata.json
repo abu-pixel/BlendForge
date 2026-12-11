@@ -1,0 +1,6 @@
+{
+  "name": "BlendForge",
+  "description": "Visual Blender Add-on studio for designing properties, operators, N-panels, keymaps, and exporting ready-to-install .py and .zip Blender extensions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
